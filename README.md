@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=7EE787&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Roy+Horizon;Full-stack+dev+since+2013;Heavyweight+Champion+of+Sleeping;Instant+Noodles+Connoisseur" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=7EE787&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+VANTASEED;Full-stack+dev+since+2013;Heavyweight+Champion+of+Sleeping;Instant+Noodles+Connoisseur" alt="Typing intro" />
 
 **Full-stack developer · Founder of [VANTASEED studio](https://cv.vantaseed.com) · Based in Indonesia**
 
@@ -16,9 +16,9 @@
 ### About me
 
 ```csharp
-var roy = new Developer
+var vantaseed = new Developer
 {
-    Name       = "Roy Horizon",
+    Name       = "VANTASEED",
     Studio     = "VANTASEED studio",
     Location   = "Indonesia",
     Experience = $"{DateTime.Now.Year - 2013}+ years",
