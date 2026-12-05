@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=7EE787&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Roy+Horizon+%F0%9F%91%8B;Full-stack+dev+since+2013;Heavyweight+Champion+of+Sleeping+%F0%9F%92%A4;Instant+Noodles+Connoisseur+%F0%9F%8D%9C" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=7EE787&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Roy+Horizon;Full-stack+dev+since+2013;Heavyweight+Champion+of+Sleeping;Instant+Noodles+Connoisseur" alt="Typing intro" />
 
-**Full-stack developer · Founder of [VANTASEED studio](https://cv.vantaseed.com) · Based in Indonesia 🇮🇩**
+**Full-stack developer · Founder of [VANTASEED studio](https://cv.vantaseed.com) · Based in Indonesia**
 
 <a href="https://cv.vantaseed.com"><img src="https://img.shields.io/badge/Portfolio-cv.vantaseed.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=7ee787" alt="Portfolio" /></a>
 <img src="https://komarev.com/ghpvc/?username=VANTASEED&style=for-the-badge&color=238636&label=PROFILE+VIEWS" alt="Profile views" />
@@ -13,7 +13,7 @@
 
 ---
 
-### 🍜 About me
+### About me
 
 ```csharp
 var roy = new Developer
@@ -28,14 +28,14 @@ var roy = new Developer
 };
 ```
 
-- 🔭 Building **autonomuse**, audio & video enrichment tools
-- 🧠 Playing with local AI, like image upscaling in **MuseUpscale**
-- 🛠️ Making tools that take the command line out of everyday tasks
-- 💬 Ask me about C#, Python, Docker, or the best noodle flavours
+- Building **autonomuse**, audio & video enrichment tools
+- Playing with local AI, like image upscaling in **MuseUpscale**
+- Making tools that take the command line out of everyday tasks
+- Ask me about C#, Python, Docker, or the best noodle flavours
 
 ---
 
-### 🧰 Tech stack
+### Tech stack
 
 <p>
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
@@ -52,19 +52,19 @@ var roy = new Developer
 
 ---
 
-### 🚀 Featured projects
+### Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🎬 [**autonomuse**](https://github.com/VANTASEED/autonomuse) | Audio and video enrichment tools | C# |
-| 🖼️ [**MuseUpscale**](https://github.com/VANTASEED/MuseUpscale) | Simple, local AI image upscaling | Python |
-| 🐳 [**sugoi-docker**](https://github.com/VANTASEED/sugoi-docker) | Docker control without typing commands | Python |
-| 📺 [**yomi-cli**](https://github.com/VANTASEED/yomi-cli) | yomi.to version of ani-cli | Shell |
-| 🪟 [**yomi-gui**](https://github.com/VANTASEED/yomi-gui) | Desktop GUI for yomi-cli | C# |
+| [**autonomuse**](https://github.com/VANTASEED/autonomuse) | Audio and video enrichment tools | C# |
+| [**MuseUpscale**](https://github.com/VANTASEED/MuseUpscale) | Simple, local AI image upscaling | Python |
+| [**sugoi-docker**](https://github.com/VANTASEED/sugoi-docker) | Docker control without typing commands | Python |
+| [**yomi-cli**](https://github.com/VANTASEED/yomi-cli) | yomi.to version of ani-cli | Shell |
+| [**yomi-gui**](https://github.com/VANTASEED/yomi-gui) | Desktop GUI for yomi-cli | C# |
 
 ---
 
-### 📊 GitHub stats
+### GitHub stats
 
 <div align="center">
 
@@ -76,6 +76,6 @@ var roy = new Developer
 
 <div align="center">
 
-<sub>💤 Currently: probably asleep · 🍜 Otherwise: eating noodles · 💻 Rarely: both at once, while shipping code</sub>
+<sub>Currently: probably asleep · Otherwise: eating noodles · Rarely: both at once, while shipping code</sub>
 
 </div>
