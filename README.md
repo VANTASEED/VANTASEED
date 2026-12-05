@@ -1,6 +1,10 @@
-<!-- Profile README for github.com/VANTASEED — put this in a public repo named VANTASEED/VANTASEED -->
-
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./VSLogo_White.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./VSLogo_Black.png" />
+  <img src="./VSLogo_Black.png" alt="VANTASEED studio" width="440" />
+</picture>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=7EE787&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+VANTASEED;Full-stack+dev+since+2013;Heavyweight+Champion+of+Sleeping;Instant+Noodles+Connoisseur" alt="Typing intro" />
 
