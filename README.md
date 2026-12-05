@@ -68,9 +68,6 @@ var roy = new Developer
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=VANTASEED&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VANTASEED&layout=compact&hide_border=true&theme=github_dark&langs_count=6" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com?user=VANTASEED&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
 
 </div>
